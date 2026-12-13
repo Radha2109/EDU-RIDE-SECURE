@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduRide Secure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🚌 EduRide Secure</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tracking">Live Tracking</a>
+        <a href="#seats">Seat Availability</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Smart & Secure Student Transportation</h1>
+    <p>Track buses in real time. Monitor routes.
+       Ensure student safety.</p>
+    <a href="#tracking" class="btn">Track Your Bus</a>
+</section>
+
+<section class="dashboard">
+    <h2>Transport Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Buses</h3>
+            <p>12</p>
+        </div>
+
+        <div class="card">
+            <h3>Active Buses</h3>
+            <p>08</p>
+        </div>
+
+        <div class="card">
+            <h3>Students Onboard</h3>
+            <p>246</p>
+        </div>
+
+        <div class="card">
+            <h3>Available Seats</h3>
+            <p id="available">74</p>
+        </div>
+    </div>
+</section>
+
+<section id="tracking">
+    <h2>Live Bus Tracking</h2>
+    <div class="tracking-box">
+        <h3>Bus Number: TN 45 AB 1234</h3>
+        <p>Route: College - Town Bus Stand</p>
+        <p>Status: <span class="active">Active</span></p>
+        <p>GPS Latitude: 10.7905</p>
+        <p>GPS Longitude: 78.7047</p>
+        <button onclick="trackBus()">Track Location</button>
+        <p id="location"></p>
+    </div>
+</section>
+
+<section id="seats">
+    <h2>Seat Availability</h2>
+    <div class="tracking-box">
+        <p>Total Seats: 40</p>
+        <p>Occupied Seats: <span id="occupied">32</span></p>
+        <p>Available Seats: <span id="vacant">8</span></p>
+        <button onclick="updateSeats()">Refresh Seats</button>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About EduRide Secure</h2>
+    <p>
+        EduRide Secure is an intelligent student transportation
+        system that integrates ESP32, GPS modules, RF modules
+        and seat sensors to improve transportation safety.
+        It provides bus tracking, route monitoring and seat
+        availability information.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 EduRide Secure | Smart Student Transportation</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
